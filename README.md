@@ -1,3 +1,5 @@
+**English** | [Русский](https://github.com/dreddxyz/dreddxyz/blob/main/README.ru.md)
+
 ## 👋 Hey, I’m Artyom
 
 I go by **Dredd Xyz**. I run a small Web3 studio and build with Rust and Anchor on Solana. I got into smart contracts through Solidity, and I still enjoy writing the test that asks “what happens the second time?”
