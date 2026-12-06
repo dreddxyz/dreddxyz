@@ -1,17 +1,39 @@
-[English](https://github.com/dreddxyz) | **Русский**
+[English](https://github.com/dreddxyz) · **Русский**
 
-## 👋 Привет, я Артем
+# Артём Гасретов · dreddxyz
 
-В сети я **Dredd Xyz**. Я основал небольшую Web3-студию и пишу программы для Solana на Rust с Anchor. Со смарт-контрактами я познакомился через Solidity. До сих пор люблю писать тесты, которые отвечают на простой вопрос — что будет, если сделать то же самое ещё раз?
+**Web3-энтузиаст и разработчик.** Пишу на Rust и Anchor для Solana, интересуюсь bug bounty и участвую в хакатонах. Один из моих проектов вырос из простого вопроса: если на графике виден скачок цены, был ли он в соседних пулах?
 
-## 💻 Мой стек
+[Портфолио](https://dreddxyz.github.io/ru/) · [Резюме (PDF)](https://dreddxyz.github.io/resume.pdf) · [Telegram](https://t.me/dreddxyz) · [X](https://x.com/dreddxyz) · [dreddxyz@gmail.com](mailto:dreddxyz@gmail.com)
 
-![Rust](assets/rust.svg) ![Solana](assets/solana.svg) ![Anchor](assets/anchor.svg) ![Solidity](assets/solidity.svg) ![Foundry](assets/foundry.svg) ![Python](assets/python.svg)
+## Избранные проекты
 
-## 🛠 Над чем я работаю
+| [Predict Anywhere](https://github.com/dreddxyz/predict-anywhere) | [WickCheck](https://github.com/dreddxyz/wickcheck) |
+| --- | --- |
+| [![Предпросмотр рынка в Predict Anywhere](https://dreddxyz.github.io/studio/predict-anywhere.jpg)](https://predict-anywhere.don-rail-a217ad.workers.dev/) | [![Поиск скачка цены в WickCheck](https://dreddxyz.github.io/studio/wickcheck.jpg)](https://dreddxyz.github.io/wickcheck/) |
+| Расширение Chrome подбирает рынки прогнозов по посту в X и показывает предварительный расчёт ордера Jupiter в сети Solana. | Сравнивает одну свечу в нескольких DEX-пулах Solana. Видно, где цена достигла порога и где удержалась к закрытию. |
+| [Открыть демо](https://predict-anywhere.don-rail-a217ad.workers.dev/) | [Посмотреть скачок WINSTON](https://dreddxyz.github.io/wickcheck/#isolated) |
 
-- **[Anchor Counter Lab](https://github.com/dreddxyz/anchor-counter-lab)** — программа для Solana, в которой у каждого подписанта свой счётчик. В [тесте инструкции](https://github.com/dreddxyz/anchor-counter-lab/blob/main/programs/counter-lab/tests/dispatch.rs) можно увидеть, как программа обрабатывает закодированную команду и меняет значение в аккаунте с 41 на 42.
-- **[Fiber Doorlist](https://dreddxyz.github.io/fiber-doorlist/)** — гость оплачивает счёт через Fiber и получает билет. Организатор сканирует код на входе, а при повторной проверке видит, что гость уже вошёл. Весь сценарий в тестовой сети CKB занимает [26 секунд на видео](https://dreddxyz.github.io/fiber-doorlist/demo.mp4).
-- **[Тесты ERC-1363](https://github.com/jose-compu/curated-erc/pull/79)** — тесты на Foundry, которые сверяют балансы после серии переводов и проверяют, какие данные получает контракт при переводе последней единицы токена.
+## Другие работы
 
-[Портфолио](https://dreddxyz.github.io/) · [Telegram](https://t.me/dreddxyz) · [Почта](mailto:dreddxyz@gmail.com)
+- **[Secure Vault](https://github.com/dreddxyz/secure-vault)** · Сравниваю два графика выплат ETH в Solidity на одном пополнении. Любой шаг можно сохранить как тест Foundry. [Открыть Vault Replay](https://dreddxyz.github.io/secure-vault/#midpoint/4)
+- **[Fiber Doorlist](https://dreddxyz.github.io/fiber-doorlist/)** · Оплаченный счёт Fiber даёт право на один вход. В демо на тестнете Pudge повторная проверка билета показывает время первого входа.
+
+## Технологии
+
+**Solana и смарт-контракты** · Rust, Anchor, Solidity, Foundry.
+
+**Приложения и тесты** · JavaScript, Python, Node.js, Cloudflare Workers, Playwright.
+
+<details>
+<summary>Полный стек по проектам</summary>
+
+**Predict Anywhere**
+
+`JavaScript` · `HTML/CSS` · `Chrome Extensions (Manifest V3)` · `Jupiter Prediction API` · `Solana RPC` · `@solana/web3.js` · `Wallet Standard` · `Cloudflare Workers` · `Node.js` · `pnpm` · `fflate` · `ESLint` · `TypeScript (checkJs)` · `node:test` · `Playwright` · `Wrangler`
+
+**WickCheck**
+
+`JavaScript` · `HTML/CSS` · `Canvas 2D` · `CoinGecko Onchain API` · `GeckoTerminal` · `Cloudflare Workers` · `Durable Objects` · `GitHub Pages` · `Rust` · `Anchor` · `Cargo` · `Solana CLI` · `Python` · `solders` · `LiteSVM` · `Web Crypto (SHA-256, Ed25519)` · `Node.js` · `node:test` · `Playwright` · `Wrangler`
+
+</details>

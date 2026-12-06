@@ -1,17 +1,39 @@
-**English** | [Русский](https://github.com/dreddxyz/dreddxyz/blob/main/README.ru.md)
+**English** · [Русский](https://github.com/dreddxyz/dreddxyz/blob/main/README.ru.md)
 
-## 👋 Hey, I’m Artyom
+# Artyom Gasretov · dreddxyz
 
-I go by **Dredd Xyz**. I run a small Web3 studio and build with Rust and Anchor on Solana. I got into smart contracts through Solidity, and I still enjoy writing the test that asks “what happens the second time?”
+**Web3 enthusiast & dev.** I build on Solana with Rust and Anchor. I’m interested in bug bounties, and I use hackathons to try out ideas like checking whether a price spike on one chart also showed up in other pools.
 
-## 💻 Tech stack
+[Portfolio](https://dreddxyz.github.io/) · [Résumé (PDF)](https://dreddxyz.github.io/resume-en.pdf) · [Telegram](https://t.me/dreddxyz) · [X](https://x.com/dreddxyz) · [dreddxyz@gmail.com](mailto:dreddxyz@gmail.com)
 
-![Rust](assets/rust.svg) ![Solana](assets/solana.svg) ![Anchor](assets/anchor.svg) ![Solidity](assets/solidity.svg) ![Foundry](assets/foundry.svg) ![Python](assets/python.svg)
+## Featured projects
 
-## 🛠 What I’m building
+| [Predict Anywhere](https://github.com/dreddxyz/predict-anywhere) | [WickCheck](https://github.com/dreddxyz/wickcheck) |
+| --- | --- |
+| [![Predict Anywhere market preview](https://dreddxyz.github.io/studio/predict-anywhere.jpg)](https://predict-anywhere.don-rail-a217ad.workers.dev/) | [![WickCheck spike lookup](https://dreddxyz.github.io/studio/wickcheck.jpg)](https://dreddxyz.github.io/wickcheck/) |
+| Find prediction markets from a post on X and preview a Jupiter order on Solana. | Compare the same candle across Solana DEX pools. Check where the price touched a threshold and where it held at close. |
+| [Try the demo](https://predict-anywhere.don-rail-a217ad.workers.dev/) | [Replay the WINSTON spike](https://dreddxyz.github.io/wickcheck/#isolated) |
 
-- **[Anchor Counter Lab](https://github.com/dreddxyz/anchor-counter-lab)** · A Solana counter for each signer. The [instruction test](https://github.com/dreddxyz/anchor-counter-lab/blob/main/programs/counter-lab/tests/dispatch.rs) sends an encoded increment and reads the account back to verify it went from 41 to 42.
-- **[Fiber Doorlist](https://dreddxyz.github.io/fiber-doorlist/)** · Pay a Fiber invoice, get an event ticket, scan it once at the door. The [26-second demo](https://dreddxyz.github.io/fiber-doorlist/demo.mp4) shows the flow on CKB testnet.
-- **[ERC-1363 tests](https://github.com/jose-compu/curated-erc/pull/79)** · Foundry tests that track balances across callback transfers and check what the receiver gets when someone sends their last token unit.
+## Other works
 
-[Portfolio](https://dreddxyz.github.io/) · [Telegram](https://t.me/dreddxyz) · [Email](mailto:dreddxyz@gmail.com)
+- **[Secure Vault](https://github.com/dreddxyz/secure-vault)** · Two Solidity contracts use different ETH vesting schedules. Replay the same deposit in both and export a checkpoint as a Foundry test. [Open Vault Replay](https://dreddxyz.github.io/secure-vault/#midpoint/4)
+- **[Fiber Doorlist](https://dreddxyz.github.io/fiber-doorlist/)** · A paid Fiber invoice grants one admission. In the Pudge testnet demo, scanning the same pass twice counts one guest.
+
+## Tech stack
+
+**Solana and contracts** · Rust, Anchor, Solidity, Foundry.
+
+**Apps and tests** · JavaScript, Python, Node.js, Cloudflare Workers, Playwright.
+
+<details>
+<summary>Full stack by project</summary>
+
+**Predict Anywhere**
+
+`JavaScript` · `HTML/CSS` · `Chrome Extensions (Manifest V3)` · `Jupiter Prediction API` · `Solana RPC` · `@solana/web3.js` · `Wallet Standard` · `Cloudflare Workers` · `Node.js` · `pnpm` · `fflate` · `ESLint` · `TypeScript (checkJs)` · `node:test` · `Playwright` · `Wrangler`
+
+**WickCheck**
+
+`JavaScript` · `HTML/CSS` · `Canvas 2D` · `CoinGecko Onchain API` · `GeckoTerminal` · `Cloudflare Workers` · `Durable Objects` · `GitHub Pages` · `Rust` · `Anchor` · `Cargo` · `Solana CLI` · `Python` · `solders` · `LiteSVM` · `Web Crypto (SHA-256, Ed25519)` · `Node.js` · `node:test` · `Playwright` · `Wrangler`
+
+</details>
