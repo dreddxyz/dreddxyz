@@ -2,7 +2,7 @@
 
 # Artyom Gasretov · dreddxyz
 
-**Web3 enthusiast & dev.** I build on Solana with Rust and Anchor. I’m interested in bug bounties and build developer tools at hackathons.
+**Backend Developer**
 
 [Portfolio](https://dreddxyz.github.io/) · [Résumé (PDF)](https://dreddxyz.github.io/resume-en.pdf) · [Telegram](https://t.me/dreddxyz) · [X](https://x.com/dreddxyz) · [dreddxyz@gmail.com](mailto:dreddxyz@gmail.com)
 

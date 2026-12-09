@@ -2,7 +2,7 @@
 
 # Артём Гасретов · dreddxyz
 
-**Web3-энтузиаст и разработчик.** Пишу на Rust и Anchor для Solana, интересуюсь bug bounty и участвую в хакатонах.
+**Backend Developer**
 
 [Портфолио](https://dreddxyz.github.io/ru/) · [Резюме (PDF)](https://dreddxyz.github.io/resume.pdf) · [Telegram](https://t.me/dreddxyz) · [X](https://x.com/dreddxyz) · [dreddxyz@gmail.com](mailto:dreddxyz@gmail.com)
 
